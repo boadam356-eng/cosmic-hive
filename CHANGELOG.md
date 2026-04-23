@@ -3,3 +3,4 @@
 - 2026-04-22: add initial project scaffold
 - 2026-04-22: add batch mint support
 - 2026-04-22: optimize tokenURI loop
+- 2026-04-23: configure hardhat network
