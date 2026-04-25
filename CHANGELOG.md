@@ -5,3 +5,4 @@
 - 2026-04-22: optimize tokenURI loop
 - 2026-04-23: configure hardhat network
 - 2026-04-23: fix royalty calculation
+- 2026-04-25: refactor contract for gas efficiency
