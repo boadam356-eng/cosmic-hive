@@ -7,3 +7,4 @@
 - 2026-04-23: fix royalty calculation
 - 2026-04-25: refactor contract for gas efficiency
 - 2026-04-26: refactor contract for gas efficiency
+- 2026-04-26: add frontend skeleton
