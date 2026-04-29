@@ -9,3 +9,4 @@
 - 2026-04-26: refactor contract for gas efficiency
 - 2026-04-26: add frontend skeleton
 - 2026-04-29: document deployment steps
+- 2026-04-29: fix nonce handling in mint
