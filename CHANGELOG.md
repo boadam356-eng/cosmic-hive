@@ -10,3 +10,4 @@
 - 2026-04-26: add frontend skeleton
 - 2026-04-29: document deployment steps
 - 2026-04-29: fix nonce handling in mint
+- 2026-05-04: add .env.example
